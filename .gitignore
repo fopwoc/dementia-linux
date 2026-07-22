@@ -1,0 +1,7 @@
+/vm/
+/out/*
+!/out/.gitkeep
+
+.idea
+
+.DS_Store

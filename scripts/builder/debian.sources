@@ -1,0 +1,11 @@
+Types: deb
+URIs: https://snapshot.debian.org/archive/debian/@DEBIAN_SNAPSHOT@
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+
+Types: deb
+URIs: https://snapshot.debian.org/archive/debian-security/@DEBIAN_SNAPSHOT@
+Suites: trixie-security
+Components: main
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
